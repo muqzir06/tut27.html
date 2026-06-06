@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+</head>
+<style>
+    h1 {
+        background-color: aquamarine;
+        color: black;
+        font-weight: bold;
+        text-align: center;
+    }
+    /* { if p is container by any li which is contained by div } */
+
+    /* div li p {
+        color: rgb(233, 181, 233);
+        background-color: black;
+        font-weight: bold;
+    } */
+  
+      /*{  if p is right inside div then this CSS will be appplied  } */
+
+     /* div > p {
+        color: rgb(228, 187, 228);
+        background-color: black;
+        font-weight: bold;
+    }  */
+
+
+       /*{  if p is right after div i.e p is the next sibiling of div  } */
+    /* div + p{
+        color: aliceblue;
+        background-color: rgb(48, 48, 234);
+    } */
+</style>
+
+<body>
+    <h1>This is more no selector</h1>
+    <div class="container">
+        <ul>
+            <li class="item">
+                <p>This is anoter paragraph inside li</p>
+                   <li>This is a paragraph</li>
+            </li>
+
+        </ul>
+        <div class="row">
+            <p>This is a paragraph</p>
+        </div>
+        <p>This is another paragraph </p>
+    </div>
+    <p>This is outermost paragraph</p>
+</body>
+
+</html>
